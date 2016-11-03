@@ -1,6 +1,4 @@
-Welcome to the avalon7-docs wiki!
-
-
+= ChangeLog =
 == Controller Firmware ==
 === [https://canaan.io/downloads/software/avalon7/openwrt/20161102 20161102] ===
 * Version: '''Avalon Firmware - 20161102'''
@@ -44,3 +42,35 @@ Welcome to the avalon7-docs wiki!
 * Notice: Only for testing purpose
 
 === [http://build.canaan-creative.com:8080/~buildbot/avalon7/openwrt/ Daily build] ===
+
+== MM Firmware ==
+
+=== [https://canaan.io/downloads/software/avalon7/mm/2016-10-31/ 2016-10-31] ===
+* Version '''7111610-810cba0'''
+* First MM's firmware for A711/A721
+
+=== [http://build.canaan-creative.com:8080/~buildbot/avalon7/mm/ Daily build] ===
+
+== PMU Firmware ==
+=== [https://canaan.io/downloads/software/avalon7/pmu/2016-09-03 2016-09-03] ===
+* Version '''7C1608-cf8875d0'''
+* First PMU's firmware for A711
+
+=== [https://canaan.io/downloads/software/avalon7/pmu/nexttesting NEXT-TESTING] ===
+* Notice: Only for testing purpose
+
+=== [http://build.canaan-creative.com:8080/~buildbot/avalon7/pmu/ Daily build] ===
+
+== Hash test Firmware ==
+=== [https://canaan.io/downloads/software/avalon7/hash_test/2016-10-28 2016-10-28] ===
+* Version '''7111610-5db2440'''
+* Hash unit test firmware for A711
+* Update the core test voltage to 4903
+
+=== [https://canaan.io/downloads/software/avalon7/hash_test/2016-10-11 2016-10-11] ===
+* Version '''7111610-07c8000'''
+* Hash unit test firmware for A711
+
+=== [https://canaan.io/downloads/software/avalon7/hash_test/2016-09-13 2016-09-13] ===
+* Version '''7111609-339fc70'''
+* Hash unit test firmware for A711
