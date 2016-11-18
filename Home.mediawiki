@@ -40,37 +40,38 @@
 * Support Raspberry Pi 1,2,3
 
 === Next Testing ===
-* Notice: Only for testing purpose
+* Notice: ONLY for testing purpose
 * Download link '''[https://canaan.io/downloads/software/avalon7/openwrt/nexttesting Firmware - NEXT-TESTING]'''
-* Daily build download link '''[http://build.canaan-creative.com:8080/~buildbot/avalon7/openwrt/ Firmware DAILY-BUILD]'''
+* Daily build download link '''[http://build.canaan-creative.com:8080/~buildbot/avalon7/openwrt/ Firmware - DAILY-BUILD]'''
 
 == MM Firmware ==
-=== [https://canaan.io/downloads/software/avalon7/mm/2016-10-31/ 2016-10-31] ===
-* Version '''7111610-810cba0'''
+=== Version 7111610-810cba0 ===
+* Download link '''[https://canaan.io/downloads/software/avalon7/mm/2016-10-31/ 2016-10-31]'''
 * First MM's firmware for A711/A721
 
-=== [http://build.canaan-creative.com:8080/~buildbot/avalon7/mm/ Daily build] ===
+=== Daily build ===
+* Downloads link '''[http://build.canaan-creative.com:8080/~buildbot/avalon7/mm/ Daily build]'''
 
-== PMU Firmware ==
-=== [https://canaan.io/downloads/software/avalon7/pmu/2016-09-03 2016-09-03] ===
-* Version '''7C1608-cf8875d0'''
+== PMU firmware ==
+=== Version 7C1608-cf8875d0
+* Download link '''[https://canaan.io/downloads/software/avalon7/pmu/2016-09-03 2016-09-03]'''
 * First PMU's firmware for A711
 
-=== [https://canaan.io/downloads/software/avalon7/pmu/nexttesting NEXT-TESTING] ===
+== PMU next testing ==
 * Notice: Only for testing purpose
-
-=== [http://build.canaan-creative.com:8080/~buildbot/avalon7/pmu/ Daily build] ===
+* Download link '''[https://canaan.io/downloads/software/avalon7/pmu/nexttesting NEXT-TESTING]'''
+* Daily build download link '''[http://build.canaan-creative.com:8080/~buildbot/avalon7/pmu/ Daily build]'''
 
 == Hash test Firmware ==
-=== [https://canaan.io/downloads/software/avalon7/hash_test/2016-10-28 2016-10-28] ===
-* Version '''7111610-5db2440'''
+=== Version 7111610-5db2440 ===
+* Download link '''[https://canaan.io/downloads/software/avalon7/hash_test/2016-10-28 2016-10-28]'''
 * Hash unit test firmware for A711
 * Update the core test voltage to 4903
 
-=== [https://canaan.io/downloads/software/avalon7/hash_test/2016-10-11 2016-10-11] ===
-* Version '''7111610-07c8000'''
+=== Version 7111610-07c8000 ===
+* Download link '''[https://canaan.io/downloads/software/avalon7/hash_test/2016-10-11 2016-10-11]'''
 * Hash unit test firmware for A711
 
-=== [https://canaan.io/downloads/software/avalon7/hash_test/2016-09-13 2016-09-13] ===
-* Version '''7111609-339fc70'''
+=== Version 7111609-339fc70 ===
+* Download link '''[https://canaan.io/downloads/software/avalon7/hash_test/2016-09-13 2016-09-13]'''
 * Hash unit test firmware for A711
