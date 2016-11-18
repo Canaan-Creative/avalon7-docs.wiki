@@ -1,2 +1,3 @@
-[[AvalonMiner 721 information]]
-[[AvalonMiner 721 firmware]]
+[[AvalonMiner 721 Information]]
+[[AvalonMiner 721 Firmware Downloads]]
+[[AvalonMiner 721 packaging instruction]]
