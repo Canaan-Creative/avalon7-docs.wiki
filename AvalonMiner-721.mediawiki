@@ -1,0 +1,11 @@
+ Hashrate: 6Ths + 10% (With 72x 16nm chips)
+ Power Consumption: ~ 900Watt (5%~+15%，Test with 93% transform PSU under 25C degree. Suggest use 1200W PSU and connect all eight 6PIN power connectors)
+ Overclocking: Support automatically Smart Speed
+ PSU ouput pin: 8 x 6PIN power connector
+ Controller: Raspberry Pi 1/2/3
+ AUC3: Each AUC3 can connect up to 6 devices. suggestion: 5
+ Dimensions: 350mm x 135mm x 158mm
+ Fan Specs: 12CM with Fanforming Technology
+ Protection Degree: IP20
+ Net weight: 4.3kg
+ Lifetime Operation Goal: 2 Years
