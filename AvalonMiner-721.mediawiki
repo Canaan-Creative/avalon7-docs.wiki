@@ -1,3 +1,4 @@
+= Basic Information = 
  Hashrate: 6Ths + 10% (With 72x 16nm chips)
  Power Consumption: ~ 900Watt (5%~+15%，Test with 93% transform PSU under 25C degree. Suggest use 1200W PSU and connect all eight 6PIN power connectors)
  Overclocking: Support automatically Smart Speed
