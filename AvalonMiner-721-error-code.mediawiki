@@ -1,4 +1,4 @@
-= Error Code =
+
 == '''[https://canaan.io/downloads/query_a7_ec_status.html <span style="color:red">Query EC here</span>]''' ==
 {| class="wikitable sortable" border="1"
 |-
