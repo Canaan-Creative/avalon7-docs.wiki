@@ -1,1 +1,2 @@
-Welcome to the avalon7-docs wiki!
+[[AvalonMiner 721 information]]
+[[AvalonMiner 721 firmware]]
