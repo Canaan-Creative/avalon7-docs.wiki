@@ -74,4 +74,3 @@
 === Version 7111609-339fc70 ===
 * Download link '''[https://canaan.io/downloads/software/avalon7/hash_test/2016-09-13 2016-09-13]'''
 * Hash unit test firmware for A711
-
