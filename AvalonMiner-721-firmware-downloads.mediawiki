@@ -41,6 +41,8 @@
 === Next Testing ===
 * Notice: ONLY for testing purpose
 * Download link '''[https://canaan.io/downloads/software/avalon7/openwrt/nexttesting Firmware - NEXT-TESTING]'''
+
+=== Daily build ===
 * Daily build download link '''[http://build.canaan-creative.com:8080/~buildbot/avalon7/openwrt/ Firmware - DAILY-BUILD]'''
 
 == MM Firmware ==
