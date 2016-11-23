@@ -59,6 +59,7 @@
 * Download link: '''[https://canaan.io/downloads/software/avalon7/mm/2016-11-21/ 2016-11-21]'''
 * Add PG check support
 * Fix config and pll check
+* Update pwm controller
 
 === Version 7111610-810cba0 ===
 * Download link '''[https://canaan.io/downloads/software/avalon7/mm/2016-10-31/ 2016-10-31]'''
