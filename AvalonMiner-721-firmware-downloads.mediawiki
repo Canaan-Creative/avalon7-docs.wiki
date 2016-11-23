@@ -55,6 +55,11 @@
 * Daily build download link '''[http://build.canaan-creative.com:8080/~buildbot/avalon7/openwrt/ Avalon Firmware - DAILY-BUILD]'''
 
 == MM Firmware ==
+=== Version 7211611-a574890 ===
+* Download link: '''[https://canaan.io/downloads/software/avalon7/mm/2016-10-31/ 2016-10-31]'''
+* Add PG check support
+* Fix config and pll check
+
 === Version 7111610-810cba0 ===
 * Download link '''[https://canaan.io/downloads/software/avalon7/mm/2016-10-31/ 2016-10-31]'''
 * First MM's firmware for A711/A721
