@@ -13,7 +13,7 @@
 * CGMiner: Update DH for Avalon7
 * CGMiner: Update default params for Avalon7
 * LuCI: Fix wrong link
-* LuCI: Update fan range [0, 100]
+* LuCI: Update fan range [0,100]
 * LuCI: Update Avalon Devices and Avalon Devices Status UI
 * LuCI: Minor update on Dashboard
 
