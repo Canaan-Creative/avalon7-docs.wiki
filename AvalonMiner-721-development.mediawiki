@@ -10,7 +10,7 @@
  make -j 4
 
 === Run ===
- sudo ./cgminer -o http://stratum.pool:3333 -u  work -p pass --avalon7-voltage 4825 --avalon7-freq 672:672:672:696:696:696
+ sudo ./cgminer -o http://stratum.pool:3333 -u  work -p pass
  or
  sudo ./cgminer  -o http://stratum.pool:3333 -u  work -p pass --api-allow W:127.0.0.1 --api-listen 2>./log
 
