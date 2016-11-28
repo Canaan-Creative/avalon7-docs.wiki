@@ -101,4 +101,6 @@
 
 === Next Testing ===
 * Notice: Only for testing purpose
+* Hash unit test firmware for A721
+* Add repeat test when it's failed
 * Download link '''[https://canaan.io/downloads/software/avalon7/hash_test/nexttesting NEXT-TESTING]'''
