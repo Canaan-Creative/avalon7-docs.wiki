@@ -31,3 +31,17 @@
 | Red
 | Power not good
 |}
+
+== PMU 指示灯 ==
+{| class="wikitable sortable" border="1"
+|+ 
+|-
+! LED 状态
+! 含义
+|- valign="top"
+| 绿色
+| 供电正常
+|- valign="top"
+| 红色
+| 供电异常
+|}
