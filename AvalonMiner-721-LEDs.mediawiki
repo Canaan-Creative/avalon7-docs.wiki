@@ -1,5 +1,5 @@
 == Machine LED (In front) ==
-{| class="wikitable sortable" border="1"
+{| class="wikitable sortable" border="0"
 |+ 
 |-
 ! LED Status
@@ -19,7 +19,7 @@
 |}
 
 == PMU LED (Inside) ==
-{| class="wikitable sortable" border="1"
+{| class="wikitable sortable" border="0"
 |+ 
 |-
 ! LED Status
@@ -33,7 +33,7 @@
 |}
 
 == PMU 指示灯 ==
-{| class="wikitable sortable" border="1"
+{| class="wikitable sortable" border="0"
 |+ 
 |-
 ! LED 状态
