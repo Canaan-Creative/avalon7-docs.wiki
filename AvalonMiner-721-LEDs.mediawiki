@@ -32,7 +32,7 @@
 | Power not good
 |}
 
-== PMU 指示灯 ==
+== PMU 指示灯(机器内部） ==
 {| class="wikitable sortable" border="0"
 |+ 
 |-
