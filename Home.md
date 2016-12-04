@@ -4,4 +4,4 @@
 # [[AvalonMiner 721 error code]]
 # [[AvalonMiner 721 LEDs]]
 # [[AvalonMiner 721 packaging instruction]]
-
+# [[AvalonMiner 741 firmware downloads]]
