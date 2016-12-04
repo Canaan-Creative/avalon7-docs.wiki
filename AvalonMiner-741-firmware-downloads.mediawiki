@@ -1,6 +1,7 @@
 == Controller Firmware ==
 === Next Testing ===
 * Notice: ONLY for testing purpose
+* Version: Avalon Firmware - 20161204
 * Download link '''[https://canaan.io/downloads/software/avalon741/openwrt/nexttesting Avalon Firmware - NEXT-TESTING]'''
 
 === Daily build ===
