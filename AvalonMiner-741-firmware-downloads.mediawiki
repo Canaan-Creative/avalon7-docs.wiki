@@ -18,6 +18,7 @@
 == PMU firmware ==
 === Next Testing ===
 * Notice: Only for testing purpose
+* Version: '''7C1611-95f612c0'''
 * First PMU firmware for A741
 * Download link '''[https://canaan.io/downloads/software/avalon741/pmu/nexttesting NEXT-TESTING]'''
 
