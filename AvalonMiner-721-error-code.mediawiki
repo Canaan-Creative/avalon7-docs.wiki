@@ -109,6 +109,12 @@
 | WARN
 | PLL configration check failed
 | Reboot the modular, if not good then try to replace the module.
+|- valign="top"
+| 131072
+| CODE_HUFAILED
+| WARN
+| HU configration check failed
+| Reboot the modular, if not good then try to replace the HU.
 |}
 TYPE meaning:
   '''WARN'''-It designates potentially harmful situations, but you can ignore it.
@@ -223,4 +229,10 @@ TYPE meaning:
 | 提示
 | PLL配置检测失败
 | 重启模组
+|- valign="top"
+| 131072
+| CODE_HUFAILED
+| 提示
+| HU 配置检测失败
+| 重启模组, 如果 此HU 配置检测仍失败，则更换此HU
 |}
