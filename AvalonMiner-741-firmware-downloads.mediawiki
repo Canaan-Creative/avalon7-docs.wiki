@@ -30,6 +30,6 @@
 == Hash test Firmware ==
 === Next Testing ===
 * Notice: Only for testing purpose
-* Version: '''7411612-e544e80'''
+* Version: '''7411612-102eaa0'''
 * First Hash unit test firmware for A741
 * Download link '''[https://canaan.io/downloads/software/avalon741/hash_test/nexttesting/ NEXT-TESTING]'''
