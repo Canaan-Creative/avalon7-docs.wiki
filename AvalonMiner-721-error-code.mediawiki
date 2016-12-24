@@ -132,7 +132,7 @@ TYPE meaning:
 | CODE_IDLE
 | 提示
 | 空闲
-| 检查网络连接， 检查AUC3, 检查AUC3数据线是否正常以及正确连接
+| 检查网络连接，检查AUC3，检查AUC3数据线是否正常以及正确连接
 |- valign="top"
 | 2
 | CODE_MMCRCFAILED
@@ -144,7 +144,7 @@ TYPE meaning:
 | CODE_NOFAN
 | 警告
 | 没有检测到风扇
-| 检查风扇连接线是否松动， 最后尝试更换风扇
+| 检查风扇连接线是否松动，最后尝试更换风扇
 |- valign="top"
 | 8
 | CODE_LOCK
@@ -192,31 +192,31 @@ TYPE meaning:
 | CODE_INVALIDPMU
 | 警告
 | PMU没有检测到
-| 更新PMU固件， 如果不能修复需更换PMU
+| 更新PMU固件，如果不能修复需更换PMU
 |- valign="top"
 | 2048
 | CODE_PGFAILED
 | 警告
 | 供电异常
-| 检查电源， 检查电源连接线， 最后检查PMU是否损坏
+| 检查电源，检查电源连接线，最后检查PMU是否损坏
 |- valign="top"
 | 4096
 | CODE_NTC_ERR
 | 警告
 | PMU上温度传感器检查失败 
-| 更换相应模块， 保存PMU模块用于北京工厂返修
+| 更换相应模块，保存PMU模块用于北京工厂返修
 |- valign="top"
 | 8192
 | CODE_VOL_ERR
 | 警告
 | 模组电压输入检测失败
-| 检查电源， 检查电源连接线， 更换PMU
+| 检查电源， 检查电源连接线，更换PMU
 |- valign="top"
 | 16384
 | CODE_VCORE_ERR
 | 警告
 | 模组电压输出检测失败
-| 检查电源， 检查电源连接线， 更换PMU
+| 检查电源， 检查电源连接线，更换PMU
 |- valign="top"
 | 32768
 | CODE_PMUCRCFAILED
@@ -233,6 +233,6 @@ TYPE meaning:
 | 131072
 | CODE_HUFAILED
 | 提示
-| HU 配置检测失败
-| 重启模组, 如果 此HU 配置检测仍失败，则更换此HU
+| HU配置检测失败
+| 重启模组, 如果此HU配置检测仍失败，则更换此HU
 |}
