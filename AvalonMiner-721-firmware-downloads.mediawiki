@@ -78,6 +78,8 @@
 
 === Next Testing ===
 * Notice: ONLY for testing purpose
+* Fix crc errors caused by stratum update
+* Add a new EC([https://github.com/Canaan-Creative/avalon7-docs/wiki/AvalonMiner-721-error-code CODE_HUFAILED])
 * Download link '''[https://canaan.io/downloads/software/avalon7/mm/nexttesting NEXT-TESTING]'''
 
 === Daily build ===
