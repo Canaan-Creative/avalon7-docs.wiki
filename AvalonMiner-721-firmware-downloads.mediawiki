@@ -28,8 +28,8 @@
 
 === Version 20161011 ===
 * Download link: '''[https://canaan.io/downloads/software/avalon7/openwrt/20161011 Avalon Firmware - 20161011]'''
-* CGMiner: Add crc error status on API
-* CGMiner: Add ASIC status on API
+* CGMiner: Add crc error status to API
+* CGMiner: Add ASIC status to API
 * CGMiner: Add frequency select support
 * CGMiner: Add 6 frequency settings support
 * CGMiner: Add smart speed settings support
@@ -49,7 +49,17 @@
 
 === Next Testing ===
 * Notice: ONLY for testing purpose
-* Update nonce mask from 31 to 29
+* CGMiner: Convert the avalon7 fan control to use a PID-like feedback mechanism for optimal fan speed and quasi-constant temperature
+* CGMiner: Use diff1 and diff rejected to calculate hashrate in avalon7 for a more stable displayed hashrate
+* CGMiner: Update nonce mask from 31 to 29
+* CGMiner: Add a new option voltage offset
+* CGMiner: Add nonce mask to API
+* CGMiner: Add voltage offset to API
+* LuCI: Add voltage offset support
+* LuCI: Fix reboot issue
+* OpenWrt: Bump version to 851a890647205e58363f391664696104a6608464
+* OpenWrt: Change cgminer monitor to test 3 minutely
+* OpenWrt: Add https support for wget
 * Download link '''[https://canaan.io/downloads/software/avalon7/openwrt/nexttesting Avalon Firmware - NEXT-TESTING]'''
 
 === Daily build ===
