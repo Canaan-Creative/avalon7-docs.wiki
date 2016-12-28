@@ -1,4 +1,17 @@
 == Controller Firmware ==
+* Download link: '''[https://canaan.io/downloads/software/avalon7/openwrt/20161226 Avalon Firmware - 20161226]'''
+* CGMiner: Convert the avalon7 fan control to use a PID-like feedback mechanism for optimal fan speed and quasi-constant temperature
+* CGMiner: Use diff1 and diff rejected to calculate hashrate in avalon7 for a more stable displayed hashrate
+* CGMiner: Update nonce mask from 31 to 29
+* CGMiner: Add a new option voltage offset
+* CGMiner: Add nonce mask to API
+* CGMiner: Add voltage offset to API
+* LuCI: Add voltage offset support
+* LuCI: Fix reboot issue
+* OpenWrt: Bump version to 851a890647205e58363f391664696104a6608464
+* OpenWrt: Change cgminer monitor to test 3 minutely
+* OpenWrt: Add https support for wget
+
 === Version 20161121 ===
 * Download link: '''[https://canaan.io/downloads/software/avalon7/openwrt/20161121 Avalon Firmware - 20161121]'''
 * CGMiner: Support Avalon Miner 721
@@ -49,17 +62,6 @@
 
 === Next Testing ===
 * Notice: ONLY for testing purpose
-* CGMiner: Convert the avalon7 fan control to use a PID-like feedback mechanism for optimal fan speed and quasi-constant temperature
-* CGMiner: Use diff1 and diff rejected to calculate hashrate in avalon7 for a more stable displayed hashrate
-* CGMiner: Update nonce mask from 31 to 29
-* CGMiner: Add a new option voltage offset
-* CGMiner: Add nonce mask to API
-* CGMiner: Add voltage offset to API
-* LuCI: Add voltage offset support
-* LuCI: Fix reboot issue
-* OpenWrt: Bump version to 851a890647205e58363f391664696104a6608464
-* OpenWrt: Change cgminer monitor to test 3 minutely
-* OpenWrt: Add https support for wget
 * Download link '''[https://canaan.io/downloads/software/avalon7/openwrt/nexttesting Avalon Firmware - NEXT-TESTING]'''
 
 === Daily build ===
