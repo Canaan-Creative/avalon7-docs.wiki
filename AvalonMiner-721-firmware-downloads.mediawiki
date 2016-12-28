@@ -1,4 +1,5 @@
 == Controller Firmware ==
+=== Version 20161226 ===
 * Download link: '''[https://canaan.io/downloads/software/avalon7/openwrt/20161226 Avalon Firmware - 20161226]'''
 * CGMiner: Convert the avalon7 fan control to use a PID-like feedback mechanism for optimal fan speed and quasi-constant temperature
 * CGMiner: Use diff1 and diff rejected to calculate hashrate in avalon7 for a more stable displayed hashrate
