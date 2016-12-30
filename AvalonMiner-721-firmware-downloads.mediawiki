@@ -10,7 +10,7 @@
 * CGMiner: Fix freeze in too hot mode
 * LuCI: Add voltage offset support
 * LuCI: Fix reboot issue
-* LuCI: Add a default stratum pool (HaoBTC)
+* LuCI: Add a default stratum pool 
 * OpenWrt: Bump version to 851a890647205e58363f391664696104a6608464
 * OpenWrt: Change cgminer monitor to test 3 minutely
 * OpenWrt: Add https support for wget
