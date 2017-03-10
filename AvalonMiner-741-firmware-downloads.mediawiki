@@ -17,7 +17,11 @@
 
 === Next Testing ===
 * Notice: ONLY for testing purpose
-* Download link '''[https://canaan.io/downloads/software/avalon741/mm/nexttesting NEXT-TESTING]'''
+* Version 7411703-a6ef750
+* Add separate reboot for miners
+* Reset the miner automatically when the miner works abnormally
+* Fix PVT_T pos error
+* Download link '''[https://canaan.io/downloads/software/avalon741/mm/nexttesting/2017-03-10/ NEXT-TESTING]'''
 
 === Daily build ===
 * Downloads link '''[http://build.canaan-creative.com:8080/~buildbot/avalon7/mm/MM741/ Daily build]'''
