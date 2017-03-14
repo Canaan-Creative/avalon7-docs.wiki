@@ -1,8 +1,8 @@
 == Controller Firmware ==
 === Version 20170310 ===
 * Download link: '''[https://canaan.io/downloads/software/avalon7/openwrt/20170310 Avalon Firmware - 20170310]'''
-* CGMiner: Remove useless frequency mode (AVA7_FREQ_TEMPADJ_MODE and AVA7_FREQ_CUTOFF_MODE)
 * CGMiner: Bump to 4.10.0
+* CGMiner: Remove useless frequency mode (AVA7_FREQ_TEMPADJ_MODE and AVA7_FREQ_CUTOFF_MODE)
 * CGMiner: Update the default fan speed percentage
 * LuCI: Add more tips on CGMiner status page
 * mm-tools: Skip the invalid AUC when upgrade or reset MM
