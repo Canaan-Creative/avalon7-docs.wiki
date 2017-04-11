@@ -22,5 +22,8 @@
 == HU ==
 [[images/hu.jpg | 320px]]
 
+== PMU ==
+[[images/pmu.jpg | 320px]]
+
 == MM ==
 [[images/mm.jpg | 320px]]
