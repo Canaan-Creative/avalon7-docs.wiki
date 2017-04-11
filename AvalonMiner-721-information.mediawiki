@@ -13,14 +13,14 @@
 
 = Images =
 == Machine ==
-[[File:./images/a721_front.jpg | 320px]]
-[[File:./images/a721_back.jpg | 320px]]
+[[images/a721_front.jpg | 320px]]
+[[images/a721_back.jpg | 320px]]
 
 == A3212 ==
-[[File:./images/a3212.jpg | 320px]]
+[[images/a3212.jpg | 320px]]
 
 == HU ==
-[[File:./images/hu.jpg | 320px]]
+[[images/hu.jpg | 320px]]
 
 == MM ==
-[[File:./images/mm.jpg | 320px]]
+[[images/mm.jpg | 320px]]
