@@ -33,9 +33,10 @@
 
 === Next Testing ===
 * Notice: ONLY for testing purpose
-* Version 7411706-3162860
-* Download link '''[https://canaan.io/downloads/software/avalon741/mm/nexttesting/2017-06-03/ 2017-06-03]'''
+* Version 7411706-3e3ab60
+* Download link '''[https://canaan.io/downloads/software/avalon741/mm/nexttesting/2017-06-05/ 2017-06-05]'''
 * Add factory info support
+* Fix MM cann't work when it received the incomplete configuration.
 
 === Daily build ===
 * Downloads link '''[http://build.canaan-creative.com:8080/~buildbot/avalon7/mm/MM741/ Daily build]'''
