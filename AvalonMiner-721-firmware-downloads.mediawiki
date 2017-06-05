@@ -73,7 +73,9 @@
 
 === Next Testing ===
 * Notice: ONLY for testing purpose
-* Download link '''[https://canaan.io/downloads/software/avalon7/openwrt/nexttesting Avalon Firmware - NEXT-TESTING]'''
+* Download link '''[https://canaan.io/downloads/software/avalon7/openwrt/nexttesting/20170603/ Avalon Firmware - 20170603]'''
+* CGMiner: Add factory info support
+* LuCI: Remove useless options
 
 === Daily build ===
 * Daily build download link '''[http://build.canaan-creative.com:8080/~buildbot/avalon7/openwrt/ Avalon Firmware - DAILY-BUILD]'''
@@ -103,7 +105,9 @@
 
 === Next Testing ===
 * Notice: ONLY for testing purpose
-* Download link '''[https://canaan.io/downloads/software/avalon7/mm/nexttesting NEXT-TESTING]'''
+* Version 7211706-3162860
+* Download link '''[https://canaan.io/downloads/software/avalon7/mm/nexttesting/2017-06-03/ 2017-06-03]'''
+* Add factory info support
 
 === Daily build ===
 * Downloads link '''[http://build.canaan-creative.com:8080/~buildbot/avalon7/mm/ Daily build]'''
