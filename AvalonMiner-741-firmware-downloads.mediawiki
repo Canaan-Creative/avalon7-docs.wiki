@@ -1,4 +1,10 @@
 == Controller Firmware ==
+=== Version 20170603 ===
+* Download link '''[https://canaan.io/downloads/software/avalon741/openwrt/20170603/ Avalon Firmware - 20170603]'''
+* CGMiner: Add factory info support
+* LuCI: Remove useless options
+* OpenWrt: Add AvalonMiner Controller Gen 2 support
+
 === Version 20170310 ===
 * Download link '''[https://canaan.io/downloads/software/avalon741/openwrt/20170310/ Avalon Firmware - 20170310]'''
 * CGMiner: Bump to 4.10.0
@@ -13,14 +19,16 @@
 
 === Next Testing ===
 * Notice: ONLY for testing purpose
-* Download link '''[https://canaan.io/downloads/software/avalon7/openwrt/nexttesting/20170603/ Avalon Firmware - 20170603]'''
-* CGMiner: Add factory info support
-* LuCI: Remove useless options
 
 === Daily build ===
 * Daily build download link '''[http://build.canaan-creative.com:8080/~buildbot/avalon7/openwrt/ Avalon Firmware - DAILY-BUILD]'''
 
 == MM Firmware ==
+=== Version 7411706-3162860 ===
+* Download link '''[https://canaan.io/downloads/software/avalon741/mm/2017-06-03/ 2017-06-03]'''
+* Add factory info support
+* Add AvalonMiner Controller Gen 2 support
+
 === Version 7411703-a6ef750 ===
 * Download link '''[https://canaan.io/downloads/software/avalon741/mm/2017-03-10/ 2017-03-10]'''
 * Add separate reboot for miners
@@ -35,7 +43,6 @@
 * Notice: ONLY for testing purpose
 * Version 7411706-3e3ab60
 * Download link '''[https://canaan.io/downloads/software/avalon741/mm/nexttesting/2017-06-05/ 2017-06-05]'''
-* Add factory info support
 * Fix MM cann't work when it received the incomplete configuration.
 
 === Daily build ===
