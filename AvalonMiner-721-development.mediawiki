@@ -59,4 +59,4 @@
   Memo: Reboot MM in the modular
   Format: '''ascset|ASCN,reboot,modularid'''
     modularid: [1, AVA7_DEFAULT_MODULARS - 1]
-  eg: cgminer-api "ascset|0, reboot,1"
+  eg: cgminer-api "ascset|0,reboot,1"
