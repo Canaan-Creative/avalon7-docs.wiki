@@ -14,7 +14,7 @@
  or
  sudo ./cgminer  -o http://stratum.pool:3333 -u  work -p pass --api-allow W:127.0.0.1 --api-listen 2>./log
 
-=== Run with ssplus ===
+=== Run with ssplus (Only works on AvalonMiner Controller Gen2)===
  sudo ./cgminer -o http://stratum.pool:3333 -u  work -p pass --avalon7-ssplus-enable
  or
  sudo ./cgminer  -o http://stratum.pool:3333 -u  work -p pass --avalon7-ssplus-enable --api-allow W:127.0.0.1 --api-listen 2>./log
