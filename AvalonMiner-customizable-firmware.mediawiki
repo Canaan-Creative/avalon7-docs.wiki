@@ -1,4 +1,4 @@
-We let the user to build the firmware for new features.
+We let the user to build the firmware with new features.
 
 The current build script can support '''DHCP''' and '''NiceHash'''.
 
