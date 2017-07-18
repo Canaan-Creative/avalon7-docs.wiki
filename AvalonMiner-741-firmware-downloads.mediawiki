@@ -61,12 +61,13 @@
 * Download link '''[http://build.canaan-creative.com:8080/~buildbot/avalon7/pmu/PMU741/ Daily build]'''
 
 == Hash test Firmware ==
+=== Version: 7411707-77ce770 ===
+* Download link '''[https://canaan.io/downloads/software/avalon741/hash_test/2017-07-03/ 2017-07-03]'''
+* Update frequency 92MHz to 192MHz
+
 === Version 7411612-0cb7c30 ===
 * Download link '''[https://canaan.io/downloads/software/avalon741/hash_test/2016-12-27/ 2016-12-27]'''
 * Hash unit test firmware for A741
 
 === Next Testing ===
 * Notice: Only for testing purpose
-* Version: 7411707-77ce770
-* Download link '''[https://canaan.io/downloads/software/avalon741/hash_test/nexttesting/2017-07-03/ NEXT-TESTING]'''
-* Update frequency 92MHz to 192MHz
