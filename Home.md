@@ -5,3 +5,4 @@
 # [[AvalonMiner 741 firmware downloads]]
 # [[AvalonMiner error code]]
 # [[AvalonMiner LEDs]]
+# [[AvalonMiner customizable firmware]]
