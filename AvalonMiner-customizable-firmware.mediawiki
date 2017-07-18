@@ -1,0 +1,21 @@
+We let the user to build the firmware for new features.
+
+The current build script can support '''DHCP''' and '''NiceHash'''.
+
+== Get the build script ==
+  cd ~
+  wget https://raw.githubusercontent.com/Canaan-Creative/Avalon-extras/master/scripts/build-avalon-image.sh
+  chmod +x build-avalon-image.sh
+
+== Build the custom firmware with the FEATURE setting(Support NiceHash or DHCP now) ==
+Take NiceHash for example
+For Raspberry Pi 3
+  FEATURE=NiceHash CORE_NUM=13 AVA_MACHINE=avalon7 AVA_TARGET_BOARD=rpi3-modelb ./build-avalon-image.sh --build
+
+For Raspberry Pi 2
+  FEATURE=NiceHash CORE_NUM=13 AVA_MACHINE=avalon7 AVA_TARGET_BOARD=rpi2-modelb ./build-avalon-image.sh --build
+
+For Raspberry Pi 1
+  FEATURE=NiceHash CORE_NUM=13 AVA_MACHINE=avalon7 AVA_TARGET_BOARD=rpi1-modelb ./build-avalon-image.sh --build
+
+When build finish without failure, you can find the firmware under '''avalon/bin'''
