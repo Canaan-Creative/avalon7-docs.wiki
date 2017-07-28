@@ -20,3 +20,5 @@ For Raspberry Pi 1 Model B
   FEATURE=NiceHash AVA_MACHINE=avalon7 AVA_TARGET_BOARD=rpi1-modelb ./build-avalon-image.sh --build
 
 When build finish without failure, you can find the firmware under '''avalon/bin'''
+
+You can also download the release [https://github.com/Canaan-Creative/avalon7-docs/wiki/AvalonMiner-741-firmware-downloads#Feature_builds here].
