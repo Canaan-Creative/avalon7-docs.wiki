@@ -36,6 +36,10 @@ Anyone can build it from the scratch, [https://github.com/Canaan-Creative/avalon
 * Download link '''[https://canaan.io/downloads/people/mikeqin/avalon741/openwrt/nicehash/20170719/ Avalon Firmware - 20170719]'''
 * Support NiceHash
 
+==== bitcoind feature ====
+* Download link '''[https://canaan.io/downloads/people/mikeqin/avalon741/openwrt/bitcoind/20170727/ Avalon Firmware - 20170727]'''
+* Support bitcoind
+
 === Daily build ===
 * Daily build download link '''[http://build.canaan-creative.com:8080/~buildbot/avalon7/openwrt/ Avalon Firmware - DAILY-BUILD]'''
 
