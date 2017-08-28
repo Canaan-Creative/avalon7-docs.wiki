@@ -77,7 +77,9 @@ Anyone can build it from the scratch, [https://github.com/Canaan-Creative/avalon
 
 === Next Testing ===
 * Notice: Only for testing purpose
-* Download link '''[https://canaan.io/downloads/software/avalon741/pmu/nexttesting NEXT-TESTING]'''
+* Version 7C1708-b22b4ec0
+* Download link '''[http://build.canaan-creative.com:8080/~johnson/pmu741/2017-08-28/ NEXT-TESTING]'''
+* Optimize power-up sequence
 
 === Daily build ===
 * Download link '''[http://build.canaan-creative.com:8080/~buildbot/avalon7/pmu/PMU741/ Daily build]'''
