@@ -75,10 +75,6 @@ Anyone can build it from the scratch, [https://github.com/Canaan-Creative/avalon
 * Download link '''[https://canaan.io/downloads/software/avalon741/pmu/2016-11-30/ 2016-11-30]'''
 * First PMU's firmware for A741
 
-=== Version 7C1708-b22b4ec0 ===
-* Download link '''[https://canaan.io/downloads/software/avalon741/pmu/2017-08-28/ 2017-08-28]'''
-* Optimize power-up sequence
-
 === Next Testing ===
 * Notice: Only for testing purpose
 
