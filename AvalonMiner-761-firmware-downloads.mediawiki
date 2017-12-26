@@ -1,0 +1,34 @@
+== Controller Firmware ==
+=== Version 20170719 ===
+* Download link '''[https://canaan.io/downloads/software/avalon761/openwrt/20170719/ Avalon Firmware - 20170719]'''
+* LuCI: Add miner start and stop function
+* OpenWrt: Disable IPv6 DHCP server default
+
+=== Next Testing ===
+* Notice: ONLY for testing purpose
+
+== MM Firmware ==
+=== Version 7611712-5d9ba60 ===
+* Download link '''[https://canaan.io/downloads/software/avalon761/mm/2017-12-25/ 2017-12-25]'''
+* Update voltage offset store
+* Update set voltage output
+
+=== Version 7611712-e050810 ===
+* Download link '''[https://canaan.io/downloads/software/avalon761/mm/2017-12-12/ 2017-12-12]'''
+* Add the limit to the voltage level of power
+* Fix the pg error code
+
+=== Version 7611710-e0fc2f0 ===
+* Download link '''[https://canaan.io/downloads/software/avalon761/mm/2017-10-19/ 2017-10-19]'''
+* First MM's firmware for A761
+
+=== Next Testing ===
+* Notice: ONLY for testing purpose
+
+== Hash Test Firmware ==
+=== Version 7611710-7c28030 ===
+* Download link '''[https://canaan.io/downloads/software/avalon761/hash_test/2017-10-31/ 2017-10-31]'''
+* Hash unit test firmware for A761
+
+=== Next Testing ===
+* Notice: Only for testing purpose
